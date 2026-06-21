@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>formularios</title>
+   <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+   <main class="contenedor">
+<header class="encabezado">
+   <h1>Formulario de Inscripción</h1>
+   <p>Complete los datos para inscribirse al curso</p>
+</header>
+
+   <form id="formInscripcion" class="formulario">
+<!-- Campo de texto -->
+<div class="campo">
+   <label for="nombre">Nombre completo</label>
+   <input type="text" id="nombre" required
+placeholder="Ej: María Pérez">
+</div>
+<!-- Campo email -->
+   <div class="campo">
+   <label for="email">Correo electrónico</label>
+ <input type="email" id="email" required
+   placeholder="ejemplo@correo.com">
+ </div>
+ <!-- Campo de teléfono -->
+ <div class="campo">
+   <label for="telefono">Teléfono</label>
+   <input type="tel" id="telefono" required
+ placeholder="3001234567">
+ </div>
+ <!-- Campo numérico -->
+ <div class="campo">
+   <label for="edad">Edad</label>
+   <input type="number" id="edad" min="15" max="99" required>
+ </div>
+ <!-- Campo de fecha -->
+<div class="campo">
+    <label for="fechaNac">Fecha de nacimiento</label>
+ <input type="date" id="fechaNac" required>
+ </div>
+ <!-- Selección de opciones (radio) -->
+ <div class="campo">
+ <label>Género</label>
+    <div class="opciones">
+    <label class="radio">
+    <input type="radio" name="genero" value="Femenino"> Femenino
+ </label>
+<label class="radio">
+    <input type="radio" name="genero" value="Masculino"> Masculino
+ </label>
+<label class="radio">
+    <input type="radio" name="genero" value="Otro"> Otro
+ </label>
+ </div>
+ </div>
+ <!-- Lista desplegable -->
+ <div class="campo">
+    <label for="curso">Curso de interés</label>
+ <select id="curso" required>
+    <option value="">-- Seleccione --</option>
+    <option value="ADSO">Análisis y Desarrollo de Software</option>
+<option value="Multimedia">Producción Multimedia</option>
+<option value="Redes">Redes y Telecomunicaciones</option>
+ </select>
+ </div>
+ <!-- Selección múltiple (checkboxes) -->
+ <div class="campo">
+ <label>Intereses (puede elegir varios)</label>
+ <div class="opciones">
+ <label class="check">
+ <input type="checkbox" name="intereses" value="Frontend"> Frontend
+ </label>
+<label class="check">
+ <input type="checkbox" name="intereses" value="Backend"> Backend
+ </label>
+<label class="check">
+ <input type="checkbox" name="intereses" value="BasesDatos"> Bases
+de Datos
+ </label>
+<label class="check">
+ <input type="checkbox" name="intereses" value="Movil"> Desarrollo
+Móvil
+ </label>
+ </div>
+ </div>
+ <!-- Área de texto -->
+  <div class="campo">
+ <label for="comentarios">Comentarios adicionales</label>
+ <textarea id="comentarios" rows="3"
+ placeholder="Cuéntenos por qué desea inscribirse..."></textarea>
+ </div>
+ <!-- Checkbox único: aceptación -->
+ <div class="campo">
+ <label class="check">
+ <input type="checkbox" id="terminos" required>
+Acepto los términos y condiciones
+ </label>
+ </div>
+ <!-- Botón de envío -->
+ <button type="submit" class="btn-principal">Inscribirme</button>
+ </form>
+ <!-- Panel donde mostraremos los datos capturados -->
+ <section id="resultado" class="resultado oculto">
+ <h2>Datos capturados</h2>
+ <pre id="vistaPrevia"></pre>
+ </section>
+ </main>
+ <script src="js/app.js"></script>
+
+</body>
+</html>

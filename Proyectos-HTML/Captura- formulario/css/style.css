@@ -1,0 +1,119 @@
+/* Reset básico */
+* {
+ margin: 0;
+ padding: 0;
+ box-sizing: border-box;
+ font-family: 'Segoe UI', Tahoma, Arial, sans-serif;
+}
+body {
+ background: linear-gradient(135deg, #094e86 0%, #076d7b 100%);
+ min-height: 100vh;
+ padding: 2rem 1rem;
+}
+.contenedor {
+ max-width: 600px;
+ margin: 0 auto;
+ background: white;
+ border-radius: 12px;
+ box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+ padding: 2rem;
+}
+.encabezado {
+ text-align: center;
+ margin-bottom: 2rem;
+ padding-bottom: 1.5rem;
+ border-bottom: 2px solid #087e68;
+}
+.encabezado h1 {
+ color: #1c6580;
+ font-size: 1.6rem;
+ margin-bottom: 0.4rem;
+}
+.encabezado p {
+ color: #6c757d;
+ font-size: 0.95rem;
+}
+.campo {
+ margin-bottom: 1.2rem;
+}
+.campo > label {
+ display: block;
+ font-weight: 600;
+ color: #333;
+ margin-bottom: 0.4rem;
+ font-size: 0.9rem;
+}
+.campo input[type="text"],
+.campo input[type="email"],
+.campo input[type="tel"],
+.campo input[type="number"],
+.campo input[type="date"],
+.campo select,
+.campo textarea {
+ width: 100%;
+ padding: 0.7rem 0.9rem;
+ border: 1px solid #ced4da;
+ border-radius: 6px;
+ font-size: 1rem;
+ font-family: inherit;
+}
+.campo input:focus,
+.campo select:focus,
+.campo textarea:focus {
+ outline: none;
+ border-color: #39A900;
+ box-shadow: 0 0 0 3px rgba(57,169,0,0.15);
+}
+.opciones {
+ display: flex;
+ flex-wrap: wrap;
+ gap: 0.8rem;
+}
+.radio, .check {
+ display: flex;
+ align-items: center;
+ gap: 0.4rem;
+ font-weight: normal;
+ cursor: pointer;
+ font-size: 0.95rem;
+}
+.btn-principal {
+ width: 100%;
+ padding: 0.85rem;
+ background: #39A900;
+ color: white;
+ border: none;
+ border-radius: 6px;
+ font-size: 1rem;
+ font-weight: 600;
+ cursor: pointer;
+ margin-top: 0.5rem;
+}
+.btn-principal:hover {
+ background: #2D7A00;
+}
+.resultado {
+ margin-top: 2rem;
+ padding: 1.5rem;
+ background: #EAF7E1;
+ border-left: 4px solid #39A900;
+ border-radius: 6px;
+}
+.resultado h2 {
+ color: #39A900;
+ margin-bottom: 0.8rem;
+ font-size: 1.2rem;
+}
+.resultado pre {
+ background: white;
+ padding: 1rem;
+ border-radius: 4px;
+ font-family: 'Consolas', monospace;
+ font-size: 0.85rem;
+ color: #333;
+ overflow-x: auto;
+ white-space: pre-wrap;
+}
+.oculto {
+ display: none;
+}
